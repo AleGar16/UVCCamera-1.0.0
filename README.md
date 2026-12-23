@@ -38,6 +38,12 @@ Se pubblichi questa cartella come root di un repo GitHub dedicato:
 cordova plugin add https://github.com/<user>/<repo>.git#main
 ```
 
+## Pubblicazione Play (16 KB)
+
+Per la checklist completa di compatibilita' 16 KB e lo script di scansione `.so`, vedi:
+
+- [PLAY_16KB_MIGRATION.md](C:/Users/Ansel002/Documents/GitHub/UVCCamera-1.0.0/PLAY_16KB_MIGRATION.md)
+
 ## API
 
 - `navigator.usbUvcCamera.open(options, success, error)`
